@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "The Streaming Wars",
+    "slug": "streaming-wars",
+    "articles": [
+      {
+        "id": 1,
+        "title": "Netflix vs. Disney+: The Battle for Supremacy",
+        "slug": "netflix-vs-disney-plus",
+        "author": "Emily White",
+        "date": "2025-08-04",
+        "excerpt": "A deep dive into the strategies, content libraries, and future outlook of the two biggest players in the streaming world.",
+        "content": "The streaming landscape has been reshaped in recent years, with giants like Netflix and Disney+ vying for market dominance. This article explores the key differences in their approach, from content acquisition to global expansion strategies. We analyze the subscriber growth patterns and what they indicate about consumer preferences. Furthermore, we delve into the financial implications of their massive content spending and what the future holds for these entertainment behemoths. Is there room for both to thrive, or will one emerge as the ultimate victor?",
+        "image": "https://images.unsplash.com/photo-1611162617213-6d22e4cf1378?q=80&w=1974&auto=format&fit=crop"
+      },
+      {
+        "id": 2,
+        "title": "The Future of Cable TV in a Streaming World",
+        "slug": "future-of-cable-tv",
+        "author": "Emily White",
+        "date": "2025-08-05",
+        "excerpt": "Is cable TV dying? We explore the trends of cord-cutting and how traditional media companies are adapting to the new age.",
+        "content": "For decades, cable television was the primary source of home entertainment. However, the rise of on-demand streaming services has led to a phenomenon known as 'cord-cutting.' This article examines the data behind this trend and its impact on the cable industry. We look at how cable companies are fighting back with their own streaming apps and bundles. We also discuss the role of live sports and news in keeping cable subscriptions alive. The question remains: can cable coexist with streaming, or is it destined for obsolescence?",
+        "image": "https://images.unsplash.com/photo-1598970434831-e9d3b826e005?q=80&w=2070&auto=format&fit=crop"
+      }
+    ]
+  }
+]
