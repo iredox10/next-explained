@@ -6,8 +6,14 @@
     "author": "Chris Green",
     "date": "2025-08-03",
     "excerpt": "A clear and concise explanation of how the US Electoral College works, its history, and the debate surrounding it.",
-    "content": "The Electoral College is a system that the United States uses to elect its president. Instead of a national popular vote, citizens vote for electors who then cast votes for the president. This article breaks down the process into simple terms. We explain how the number of electors per state is determined, the concept of 'winner-take-all,' and the role of faithless electors. We also explore the historical origins of the system and the arguments for and against its continued use in modern presidential elections. Understanding the Electoral College is crucial to understanding American politics.",
-    "image": "https://images.unsplash.com/photo-1532452119355-a53a64a93a54?q=80&w=2070&auto=format&fit=crop"
+    "content": "The Electoral College is a system that the United States uses to elect its president. Instead of a national popular vote, citizens vote for electors who then cast votes for the president. This article breaks down the process into simple terms.\n\nWe explain how the number of electors per state is determined, the concept of 'winner-take-all,' and the role of faithless electors. We also explore the historical origins of the system and the arguments for and against its continued use in modern presidential elections. Understanding the Electoral College is crucial to understanding American politics.",
+    "image": "https://images.unsplash.com/photo-1532452119355-a53a64a93a54?q=80&w=2070&auto=format&fit=crop",
+    "takeaways": [
+      "The US uses the Electoral College, not a national popular vote, to elect the president.",
+      "Each state gets a number of electors based on its representation in Congress.",
+      "Most states have a 'winner-take-all' system, where the popular vote winner gets all the state's electoral votes.",
+      "The system's origins and modern relevance are subjects of ongoing debate."
+    ]
   },
   {
     "id": 2,
@@ -16,7 +22,13 @@
     "author": "Maria Rodriguez",
     "date": "2025-08-02",
     "excerpt": "Demystifying the complex world of quantum computers and their potential to revolutionize technology and science.",
-    "content": "Quantum computing is a revolutionary type of computing that leverages the principles of quantum mechanics to solve problems too complex for classical computers. This explainer covers the basics of quantum concepts like qubits, superposition, and entanglement. We discuss the potential applications of quantum computers, from developing new medicines to creating unbreakable encryption. While still in its early stages, quantum computing holds the promise of transforming fields like medicine, materials science, and artificial intelligence. This is what you need to know about the next frontier of computing.",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2070&auto=format&fit=crop"
+    "content": "Quantum computing is a revolutionary type of computing that leverages the principles of quantum mechanics to solve problems too complex for classical computers. This explainer covers the basics of quantum concepts like qubits, superposition, and entanglement.\n\nWe discuss the potential applications of quantum computers, from developing new medicines to creating unbreakable encryption. While still in its early stages, quantum computing holds the promise of transforming fields like medicine, materials science, and artificial intelligence. This is what you need to know about the next frontier of computing.",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2070&auto=format&fit=crop",
+    "takeaways": [
+      "Quantum computing uses principles of quantum mechanics like qubits, superposition, and entanglement.",
+      "It has the potential to solve problems that are impossible for classical computers.",
+      "Potential applications include medicine, materials science, and cryptography.",
+      "The technology is still in its early stages of development."
+    ]
   }
 ]
