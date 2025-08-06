@@ -4,26 +4,44 @@
     "title": "The Streaming Wars",
     "slug": "streaming-wars",
     "articles": [
-      {
-        "id": 1,
-        "title": "Netflix vs. Disney+: The Battle for Supremacy",
-        "slug": "netflix-vs-disney-plus",
-        "author": "Emily White",
-        "date": "2025-08-04",
-        "excerpt": "A deep dive into the strategies, content libraries, and future outlook of the two biggest players in the streaming world.",
-        "content": "The streaming landscape has been reshaped in recent years, with giants like Netflix and Disney+ vying for market dominance. This article explores the key differences in their approach, from content acquisition to global expansion strategies. We analyze the subscriber growth patterns and what they indicate about consumer preferences. Furthermore, we delve into the financial implications of their massive content spending and what the future holds for these entertainment behemoths. Is there room for both to thrive, or will one emerge as the ultimate victor?",
-        "image": "https://images.unsplash.com/photo-1611162617213-6d22e4cf1378?q=80&w=1974&auto=format&fit=crop"
-      },
-      {
-        "id": 2,
-        "title": "The Future of Cable TV in a Streaming World",
-        "slug": "future-of-cable-tv",
-        "author": "Emily White",
-        "date": "2025-08-05",
-        "excerpt": "Is cable TV dying? We explore the trends of cord-cutting and how traditional media companies are adapting to the new age.",
-        "content": "For decades, cable television was the primary source of home entertainment. However, the rise of on-demand streaming services has led to a phenomenon known as 'cord-cutting.' This article examines the data behind this trend and its impact on the cable industry. We look at how cable companies are fighting back with their own streaming apps and bundles. We also discuss the role of live sports and news in keeping cable subscriptions alive. The question remains: can cable coexist with streaming, or is it destined for obsolescence?",
-        "image": "https://images.unsplash.com/photo-1598970434831-e9d3b826e005?q=80&w=2070&auto=format&fit=crop"
-      }
+      { "id": 1, "title": "Netflix vs. Disney+", "slug": "netflix-vs-disney-plus", "image": "https://images.unsplash.com/photo-1611162617213-6d22e4cf1378?q=80&w=1974&auto=format&fit=crop" },
+      { "id": 2, "title": "The Future of Cable TV", "slug": "future-of-cable-tv", "image": "https://images.unsplash.com/photo-1598970434831-e9d3b826e005?q=80&w=2070&auto=format&fit=crop" }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "The AI Revolution",
+    "slug": "ai-revolution",
+    "articles": [
+      { "id": 1, "title": "Generative AI Explained", "slug": "generative-ai-explained", "image": "https://images.unsplash.com/photo-1593349480503-64d4a7c49f0f?q=80&w=2070&auto=format&fit=crop" },
+      { "id": 2, "title": "AI in Healthcare", "slug": "ai-in-healthcare", "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2070&auto=format&fit=crop" }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Space Race: The New Frontier",
+    "slug": "space-race-new-frontier",
+    "articles": [
+      { "id": 1, "title": "Mars Colonization Efforts", "slug": "mars-colonization", "image": "https://images.unsplash.com/photo-1614726340321-938f47b5e5ea?q=80&w=1974&auto=format&fit=crop" },
+      { "id": 2, "title": "The Business of Satellites", "slug": "satellite-business", "image": "https://images.unsplash.com/photo-1581793226801-44d63e44c2b9?q=80&w=2070&auto=format&fit=crop" }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "The Future of Food",
+    "slug": "future-of-food",
+    "articles": [
+      { "id": 1, "title": "Lab-Grown Meat: A Solution?", "slug": "lab-grown-meat", "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?q=80&w=2070&auto=format&fit=crop" },
+      { "id": 2, "title": "Vertical Farming Innovations", "slug": "vertical-farming", "image": "https://images.unsplash.com/photo-1622483727539-a8b9416b2b3e?q=80&w=1964&auto=format&fit=crop" }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Cybersecurity in the Modern Age",
+    "slug": "modern-cybersecurity",
+    "articles": [
+      { "id": 1, "title": "The Threat of Ransomware", "slug": "ransomware-threat", "image": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?q=80&w=2070&auto=format&fit=crop" },
+      { "id": 2, "title": "Protecting Your Digital Identity", "slug": "digital-identity-protection", "image": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?q=80&w=2070&auto=format&fit=crop" }
     ]
   }
 ]
