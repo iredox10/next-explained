@@ -4,13 +4,15 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Search, Menu, X } from 'lucide-react';
+import { Search, Menu, X, Sun, Moon } from 'lucide-react';
 import Logo from './Logo';
+import { useTheme } from '@/context/ThemeContext';
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const pathname = usePathname();
+  const { theme, toggleTheme } = useTheme();
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 10);
@@ -67,14 +69,20 @@ const Header = () => {
               </ul>
             </nav>
 
-            <div className="hidden md:flex items-center">
+            <div className="hidden md:flex items-center space-x-2">
+              <button onClick={toggleTheme} className={`p-2 rounded-full transition-colors duration-300 ${isScrolled ? 'text-gray-700 hover:bg-gray-200' : 'text-white hover:bg-white/20'}`}>
+                {theme === 'dark' ? <Sun size={22} /> : <Moon size={22} />}
+              </button>
               <button className={`p-2 rounded-full transition-colors duration-300 ${isScrolled ? 'text-gray-700 hover:bg-gray-200' : 'text-white hover:bg-white/20'}`}>
                 <Search size={22} />
               </button>
             </div>
 
             {/* Mobile Menu Button */}
-            <div className="md:hidden">
+            <div className="md:hidden flex items-center space-x-2">
+              <button onClick={toggleTheme} className={isScrolled ? 'text-gray-800' : 'text-white'}>
+                {theme === 'dark' ? <Sun size={28} /> : <Moon size={28} />}
+              </button>
               <button onClick={() => setIsMenuOpen(true)} className={isScrolled ? 'text-gray-800' : 'text-white'}>
                 <Menu size={28} />
               </button>

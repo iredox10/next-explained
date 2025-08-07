@@ -1,6 +1,7 @@
 'use client';
 
 import { useAuth } from '@/context/AuthContext';
+import UserPermissions from '@/components/UserPermissions';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 
@@ -49,6 +50,7 @@ export default function SettingsPage() {
           </button>
         </div>
       </div>
+      <UserPermissions />
     </div>
   );
 }

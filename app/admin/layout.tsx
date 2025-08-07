@@ -40,6 +40,16 @@ export default function AdminLayout({ children }: { children: ReactNode }) {
                 <FileText className="mr-3" /> Articles
               </Link>
             </li>
+            <li>
+              <Link href="/admin/series" className="flex items-center p-4 hover:bg-purple-700">
+                <FileText className="mr-3" /> Series
+              </Link>
+            </li>
+            <li>
+              <Link href="/admin/explained" className="flex items-center p-4 hover:bg-purple-700">
+                <FileText className="mr-3" /> Explained
+              </Link>
+            </li>
             {user.role === 'ADMIN' && (
               <>
                 <li>

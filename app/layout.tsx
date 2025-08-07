@@ -1,4 +1,5 @@
 import { AuthProvider } from "@/context/AuthContext";
+import { ThemeProvider } from "@/context/ThemeContext";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PageWrapper from "@/components/PageWrapper";
@@ -11,14 +12,16 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>
-        <AuthProvider>
-          <Header />
-          <PageWrapper>
-            <main>{children}</main>
-          </PageWrapper>
-          <Footer />
-        </AuthProvider>
+      <body className="bg-gray-100 text-gray-900 dark:bg-gray-900 dark:text-gray-100">
+        <ThemeProvider>
+          <AuthProvider>
+            <Header />
+            <PageWrapper>
+              <main>{children}</main>
+            </PageWrapper>
+            <Footer />
+          </AuthProvider>
+        </ThemeProvider>
       </body>
     </html>
   );
