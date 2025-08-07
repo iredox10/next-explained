@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "title": "The Future of Renewable Energy",
+    "slug": "future-of-renewable-energy",
+    "authorId": "user-1",
+    "date": "2025-08-06",
+    "excerpt": "A look into the advancements and challenges in the renewable energy sector.",
+    "content": "...",
+    "image": "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?q=80&w=2070&auto=format&fit=crop",
+    "status": "PUBLISHED"
+  },
+  {
+    "id": 2,
+    "title": "The Rise of Artificial Intelligence",
+    "slug": "rise-of-ai",
+    "authorId": "user-2",
+    "date": "2025-08-05",
+    "excerpt": "How AI is transforming industries and what it means for the future of work.",
+    "content": "...",
+    "image": "https://images.unsplash.com/photo-1593349480503-64d4a7c49f0f?q=80&w=2070&auto=format&fit=crop",
+    "status": "PUBLISHED"
+  },
+  {
+    "id": 3,
+    "title": "Global Supply Chains Under Pressure",
+    "slug": "global-supply-chains-pressure",
+    "authorId": "user-2",
+    "date": "2025-08-04",
+    "excerpt": "An analysis of the vulnerabilities in global supply chains.",
+    "content": "...",
+    "image": "https://images.unsplash.com/photo-1577563908411-597b3629b349?q=80&w=2070&auto=format&fit=crop",
+    "status": "PENDING_REVIEW"
+  },
+  {
+    "id": 4,
+    "title": "The Future of Urban Mobility",
+    "slug": "future-of-urban-mobility",
+    "authorId": "user-1",
+    "date": "2025-08-03",
+    "excerpt": "From electric scooters to autonomous vehicles, how we move through cities is changing.",
+    "content": "...",
+    "image": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=2070&auto=format&fit=crop",
+    "status": "DRAFT"
+  }
+]
