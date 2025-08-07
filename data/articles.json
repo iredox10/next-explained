@@ -18,5 +18,45 @@
     "excerpt": "How AI is transforming industries and what it means for the future of work, from automation to new job creation.",
     "content": "Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo. Quisque sit amet est et sapien ullamcorper pharetra. Vestibulum erat wisi, condimentum sed, commodo vitae, ornare sit amet, wisi. Aenean fermentum, elit eget tincidunt condimentum, eros ipsum rutrum orci, sagittis tempus lacus enim ac dui. Donec non enim in turpis pulvinar facilisis. Ut felis. Praesent dapibus, neque id cursus faucibus, tortor neque egestas augue, eu vulputate magna eros eu erat.",
     "image": "https://images.unsplash.com/photo-1593349480503-64d4a7c49f0f?q=80&w=2070&auto=format&fit=crop"
+  },
+  {
+    "id": 3,
+    "title": "Global Supply Chains Under Pressure",
+    "slug": "global-supply-chains-pressure",
+    "author": "Emily White",
+    "date": "2025-08-04",
+    "excerpt": "An analysis of the vulnerabilities in global supply chains exposed by recent events and the search for resilience.",
+    "content": "The intricate network of global supply chains has been tested like never before. This article explores the factors contributing to the current strain, from geopolitical tensions to climate-related disruptions, and examines how businesses and governments are adapting to build more robust and localized systems for the future.",
+    "image": "https://images.unsplash.com/photo-1577563908411-597b3629b349?q=80&w=2070&auto=format&fit=crop"
+  },
+  {
+    "id": 4,
+    "title": "The Future of Urban Mobility",
+    "slug": "future-of-urban-mobility",
+    "author": "Chris Green",
+    "date": "2025-08-03",
+    "excerpt": "From electric scooters to autonomous vehicles, how we move through cities is changing rapidly. What does the future hold?",
+    "content": "Urban mobility is undergoing a profound transformation. This piece delves into the innovations and policies shaping the way we travel in cities, exploring the benefits and challenges of new technologies like ride-sharing, micro-mobility, and the long-awaited arrival of self-driving cars. We consider the impact on urban planning, public transport, and daily life.",
+    "image": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=2070&auto=format&fit=crop"
+  },
+  {
+    "id": 5,
+    "title": "Mental Health in the Digital Age",
+    "slug": "mental-health-digital-age",
+    "author": "Dr. Maria Rodriguez",
+    "date": "2025-08-02",
+    "excerpt": "A look at the complex relationship between social media, constant connectivity, and our psychological well-being.",
+    "content": "As our lives become increasingly intertwined with digital technologies, the impact on mental health is a growing concern. This report examines the latest research on the effects of social media, the pressure of online personas, and the importance of digital literacy and mindfulness in navigating the challenges of the modern world.",
+    "image": "https://images.unsplash.com/photo-1534612967999-42321638b3d3?q=80&w=2070&auto=format&fit=crop"
+  },
+  {
+    "id": 6,
+    "title": "The Race for Quantum Supremacy",
+    "slug": "race-for-quantum-supremacy",
+    "author": "John Smith",
+    "date": "2025-08-01",
+    "excerpt": "Nations and corporations are investing billions in quantum computing. What is it and why does it matter?",
+    "content": "Quantum computing promises to revolutionize everything from medicine to finance. This article breaks down the science behind quantum mechanics and explores the global race to build the first truly powerful quantum computer. We discuss the potential breakthroughs and the immense challenges that lie ahead in this technological frontier.",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2070&auto=format&fit=crop"
   }
 ]

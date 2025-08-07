@@ -89,7 +89,7 @@ export default function HomePage({ articles }: { articles: any[] }) {
                 </div>
                 <div className="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
                   {seriesItem.articles.slice(0, 2).map((article) => (
-                    <Link key={article.id} href={`/series/${seriesItem.slug}#${article.slug}`}>
+                    <Link key={article.id} href={`/series/${seriesItem.slug}/${article.slug}`}>
                       <div className="group bg-gray-100 rounded-lg p-4 hover:bg-gray-200 transition-colors duration-300">
                         <h4 className="text-lg font-bold text-purple-900 mb-2">{article.title}</h4>
                         <p className="text-sm text-gray-600 line-clamp-2">{article.excerpt}</p>
