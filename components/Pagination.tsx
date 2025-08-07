@@ -1,70 +1,40 @@
-'use client';
 
 import Link from 'next/link';
-import { useSearchParams } from 'next/navigation';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
 
-interface PaginationProps {
-  totalPages: number;
-}
+const Pagination = ({ totalPages, currentPage = 1 }: { totalPages: number, currentPage?: number }) => {
+  if (totalPages <= 1) return null;
 
-const Pagination = ({ totalPages }: PaginationProps) => {
-  const searchParams = useSearchParams();
-  const currentPage = Number(searchParams.get('page')) || 1;
-
-  const createPageURL = (pageNumber: number | string) => {
-    const params = new URLSearchParams(searchParams);
-    params.set('page', pageNumber.toString());
-    return `/series?${params.toString()}`;
-  };
-
-  const renderPageNumbers = () => {
-    const pageNumbers = [];
-    // Logic to render a limited set of page numbers if there are many pages
-    // For now, we'll keep it simple
-    for (let i = 1; i <= totalPages; i++) {
-      pageNumbers.push(
-        <Link
-          key={i}
-          href={createPageURL(i)}
-          className={`px-4 py-2 mx-1 rounded-md text-sm font-medium ${
-            currentPage === i
-              ? 'bg-green-600 text-white'
-              : 'bg-white text-gray-700 hover:bg-gray-100'
-          }`}
-        >
-          {i}
-        </Link>
-      );
-    }
-    return pageNumbers;
-  };
+  const pages = Array.from({ length: totalPages }, (_, i) => i + 1);
 
   return (
-    <div className="flex justify-center items-center mt-12">
-      <Link
-        href={createPageURL(currentPage - 1)}
-        className={`px-4 py-2 rounded-md text-sm font-medium ${
-          currentPage <= 1 ? 'pointer-events-none text-gray-400' : 'bg-white text-gray-700 hover:bg-gray-100'
-        }`}
-        aria-disabled={currentPage <= 1}
-      >
-        Previous
-      </Link>
+    <nav className="flex justify-center items-center space-x-4 mt-16">
+      {currentPage > 1 && (
+        <Link href={`/series?page=${currentPage - 1}`}>
+          <div className="flex items-center px-4 py-2 bg-white border border-gray-300 rounded-lg hover:bg-gray-100">
+            <ArrowLeft size={16} className="mr-2" />
+            <span>Previous</span>
+          </div>
+        </Link>
+      )}
 
-      <div className="hidden md:flex">
-        {renderPageNumbers()}
-      </div>
+      {pages.map(page => (
+        <Link key={page} href={`/series?page=${page}`}>
+          <div className={`px-4 py-2 rounded-lg ${currentPage === page ? 'bg-purple-600 text-white' : 'bg-white border border-gray-300 hover:bg-gray-100'}`}>
+            {page}
+          </div>
+        </Link>
+      ))}
 
-      <Link
-        href={createPageURL(currentPage + 1)}
-        className={`px-4 py-2 rounded-md text-sm font-medium ${
-          currentPage >= totalPages ? 'pointer-events-none text-gray-400' : 'bg-white text-gray-700 hover:bg-gray-100'
-        }`}
-        aria-disabled={currentPage >= totalPages}
-      >
-        Next
-      </Link>
-    </div>
+      {currentPage < totalPages && (
+        <Link href={`/series?page=${currentPage + 1}`}>
+          <div className="flex items-center px-4 py-2 bg-white border border-gray-300 rounded-lg hover:bg-gray-100">
+            <span>Next</span>
+            <ArrowRight size={16} className="ml-2" />
+          </div>
+        </Link>
+      )}
+    </nav>
   );
 };
 

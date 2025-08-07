@@ -15,7 +15,7 @@ const PageWrapper = ({ children }: { children: ReactNode }) => {
 
   return (
     // <div className={needsPadding ? 'pt-24' : ''}>
-    <div className={'p-25'}>
+    <div className={'md:p-25 p-10 '}>
       {children}
     </div>
   );

@@ -35,9 +35,9 @@ const Header = () => {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          isScrolled ? 'border-b border-gray-200/50 bg-white/80 backdrop-blur-lg' : ''
-        }`}
+        className={`fixed top-0 left-0 right-0 z-50 transition-all bg-black/80 backdrop-blur-lg duration-300 
+          ${isScrolled ? 'border-b border-gray-200/50 bg-white/80 backdrop-blur-lg' : ''
+          }`}
       >
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center py-4">
@@ -49,9 +49,8 @@ const Header = () => {
                 {navLinks.map((link) => (
                   <li key={link.href} className="relative">
                     <Link href={link.href}>
-                      <div className={`px-4 py-2 text-sm font-medium transition-colors duration-300 rounded-full ${
-                        !isScrolled ? 'text-white hover:text-purple-200' : 'text-gray-700 hover:text-purple-700'
-                      } ${pathname.startsWith(link.href) ? '' : 'hover:bg-transparent'}`}>
+                      <div className={`px-4 py-2 text-sm font-medium transition-colors duration-300 rounded-full ${!isScrolled ? 'text-white hover:text-purple-200' : 'text-gray-700 hover:text-purple-700'
+                        } ${pathname.startsWith(link.href) ? '' : 'hover:bg-transparent'}`}>
                         {link.label}
                       </div>
                     </Link>
@@ -67,11 +66,11 @@ const Header = () => {
                 ))}
               </ul>
             </nav>
-            
+
             <div className="hidden md:flex items-center">
-                <button className={`p-2 rounded-full transition-colors duration-300 ${isScrolled ? 'text-gray-700 hover:bg-gray-200' : 'text-white hover:bg-white/20'}`}>
-                    <Search size={22} />
-                </button>
+              <button className={`p-2 rounded-full transition-colors duration-300 ${isScrolled ? 'text-gray-700 hover:bg-gray-200' : 'text-white hover:bg-white/20'}`}>
+                <Search size={22} />
+              </button>
             </div>
 
             {/* Mobile Menu Button */}

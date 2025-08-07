@@ -1,74 +1,30 @@
-'use client';
+import Image from 'next/image';
 
-import Link from 'next/link';
-import { ArrowLeftIcon, ArrowRightIcon } from '@heroicons/react/24/solid';
-
-interface SeriesArticle {
-  slug: string;
-  title: string;
-}
-
-interface SeriesHeaderProps {
-  seriesTitle: string;
-  seriesSlug: string;
-  currentArticleIndex: number;
-  totalArticles: number;
-  previousArticle?: SeriesArticle;
-  nextArticle?: SeriesArticle;
-}
-
-const SeriesHeader = ({
-  seriesTitle,
-  seriesSlug,
-  currentArticleIndex,
-  totalArticles,
-  previousArticle,
-  nextArticle,
-}: SeriesHeaderProps) => {
-  const progressPercentage = ((currentArticleIndex + 1) / totalArticles) * 100;
+const SeriesHeader = ({ series }: { series: any }) => {
+  const firstArticleImage = series.articles[0]?.image || '/placeholder.jpg';
 
   return (
-    <div className="sticky top-[68px] bg-white shadow-md z-40">
-      {/* Progress Bar */}
-      <div className="w-full bg-gray-200 h-1">
-        <div className="bg-green-600 h-1" style={{ width: `${progressPercentage}%` }}></div>
+    <header className="relative h-[60vh] rounded-b-3xl overflow-hidden text-white">
+      <Image
+        src={firstArticleImage}
+        alt={series.title}
+        layout="fill"
+        objectFit="cover"
+        className="absolute inset-0 z-0 opacity-30"
+      />
+      <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-purple-900/80 to-black/50 z-10"></div>
+      <div className="relative z-20 flex flex-col justify-center items-center h-full text-center p-8">
+        <p className="text-lg font-semibold uppercase tracking-wider text-purple-300 mb-2">
+          Series
+        </p>
+        <h1 className="text-5xl md:text-7xl font-extrabold leading-tight mb-4 text-shadow-lg">
+          {series.title}
+        </h1>
+        <p className="text-xl text-purple-100 font-light max-w-3xl mx-auto">
+          A {series.articles.length}-part series exploring {series.title.toLowerCase()}.
+        </p>
       </div>
-
-      <div className="container mx-auto px-4">
-        <div className="flex justify-between items-center py-3">
-          {/* Left Side: Series Info */}
-          <div className="flex items-center">
-            <Link href={`/series/${seriesSlug}`} className="font-bold text-green-700 hover:underline">
-              {seriesTitle}
-            </Link>
-            <span className="mx-3 text-gray-400">|</span>
-            <span className="text-sm text-gray-600">
-              Part {currentArticleIndex + 1} of {totalArticles}
-            </span>
-          </div>
-
-          {/* Right Side: Navigation */}
-          <div className="flex items-center space-x-4">
-            <Link
-              href={previousArticle ? `/series/${previousArticle.slug}` : '#'}
-              className={`flex items-center text-sm text-gray-700 hover:text-black ${!previousArticle ? 'pointer-events-none text-gray-400' : ''}`}
-              aria-disabled={!previousArticle}
-            >
-              <ArrowLeftIcon className="h-4 w-4 mr-2" />
-              Previous
-            </Link>
-            <Link
-              href={nextArticle ? `/series/${nextArticle.slug}` : '#'}
-              className={`flex items-center text-sm text-gray-700 hover:text-black ${!nextArticle ? 'pointer-events-none text-gray-400' : ''}`}
-              aria-disabled={!nextArticle}
-            >
-              Next
-              <ArrowRightIcon className="h-4 w-4 ml-2" />
-            </Link>
-          </div>
-        </div>
-      </div>
-    </div>
+    </header>
   );
 };
 

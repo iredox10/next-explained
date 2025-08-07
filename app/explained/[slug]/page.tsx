@@ -1,19 +1,19 @@
-import ExplainedArticleClient from './client';
-import explained from '@/data/explained.json';
 import { notFound } from 'next/navigation';
+import explained from '@/data/explained.json';
+import ExplainedPage from './client';
 
-export default function ExplainedArticlePage({ params }: { params: { slug: string } }) {
-  const article = explained.find((a) => a.slug === params.slug);
+export default function Explained({ params }: { params: { slug: string } }) {
+  const item = explained.find((e) => e.slug === params.slug);
 
-  if (!article) {
+  if (!item) {
     notFound();
   }
 
-  return <ExplainedArticleClient article={article} />;
+  return <ExplainedPage item={item} />;
 }
 
 export async function generateStaticParams() {
-  return explained.map((article) => ({
-    slug: article.slug,
+  return explained.map((item) => ({
+    slug: item.slug,
   }));
 }
